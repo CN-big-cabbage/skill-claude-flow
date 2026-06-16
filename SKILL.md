@@ -1,11 +1,15 @@
 ---
 name: claude-flow
 description: Claude Code 多智能体编排平台，部署 100+ 专业 AI 智能体协同工作，通过蜂群拓扑（层级/网状/环形/星形）协调自主工作流，内置自学习、向量记忆和原生 MCP 集成
-version: 0.1.0
+version: 0.1.1
 metadata:
-  openclaw_requires: ">=1.0.0"
-  emoji: 🌊
-  homepage: https://github.com/ruvnet/claude-flow
+  openclaw:
+    requires:
+      bins:
+        - node
+        - npx
+    emoji: 🌊
+    homepage: https://github.com/ruvnet/claude-flow
 ---
 
 # Claude-Flow — Claude Code 多智能体编排平台
